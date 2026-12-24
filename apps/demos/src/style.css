@@ -3,7 +3,7 @@
   --bg: #0b0d12;
   --muted: #9aa0a8;
   --border: #2a2f3d;
-  --accent: #2563eb;
+  --accent: #4c81a5;
 }
 
 html, body { margin: 0; background: var(--bg); color: var(--fg); font-family: ui-sans-serif, system-ui, sans-serif; }

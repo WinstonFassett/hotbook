@@ -315,7 +315,7 @@ export function renderHull(
   label: string,
   opacity?: Cell<number>,
 ): Shape[] {
-  const FILL_OPACITY = [0.05, 0.09, 0.13, 0.17];
+  const FILL_OPACITY = [0.04, 0.055, 0.07, 0.085];
   const CHIP_OPACITY = [0.22, 0.32, 0.42, 0.52];
   const fillOp = FILL_OPACITY[Math.min(depth, FILL_OPACITY.length - 1)]!;
   const chipOp = CHIP_OPACITY[Math.min(depth, CHIP_OPACITY.length - 1)]!;
